@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs><linearGradient id="g10" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4338ca" /><stop offset="100%" stop-color="#0ea5e9" /></linearGradient></defs>
+  <rect width="600" height="340" fill="url(#g10)" />
+  <circle cx="335" cy="96" r="36" fill="#fde047" fill-opacity="0.75" />
+  <rect x="225" y="106" width="140" height="62" rx="31" fill="#ffffff" fill-opacity="0.28" />
+  <text x="300" y="232" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="700">Weather Forecast</text>
+  <text x="300" y="265" text-anchor="middle" fill="#e0f2fe" font-family="sans-serif" font-size="15">Forecast • Web App</text>
+</svg>
