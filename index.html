@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Учебный проект Growing Landing — портфолио веб-разработчика">
-    <title>Growing Landing — портфолио</title>
+    <title>Growing Landing — портфолио (ЛР №14)</title>
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -22,7 +22,6 @@
             <a href="#projects">Проекты</a>
             <a href="#contact">Контакты</a>
         </nav>
-        <button class="theme-toggle" type="button" id="theme-toggle" disabled title="Реализуем на лекции №9" aria-label="Переключить тему">☾</button>
         <a class="header-cta" href="#contact">Обсудить проект <span>↗️</span></a>
     </div>
 </header>
@@ -60,7 +59,7 @@
                     <p>&nbsp;learning: <span class="orange">true</span>,</p>
                     <p>&nbsp;next: <span class="green">"JavaScript"</span></p>
                     <p>};</p>
-                    <p class="code-comment">// Будем развивать на лекциях!</p>
+                    <p class="code-comment">// ЛР №14: Storage, Debounce, Async</p>
                 </div>
             </div>
             <div class="floating-chip chip-top">✦ <span>Creative developer</span></div>
@@ -72,9 +71,9 @@
         <div class="container ticker-inner">
             <span>HTML5</span><span class="ticker-star">✳</span>
             <span>CSS3</span><span class="ticker-star">✳</span>
-            <span>RESPONSIVE</span><span class="ticker-star">✳</span>
-            <span>GRID & FLEX</span><span class="ticker-star">✳</span>
-            <span>JAVASCRIPT SOON</span>
+            <span>LOCALSTORAGE</span><span class="ticker-star">✳</span>
+            <span>DEBOUNCE</span><span class="ticker-star">✳</span>
+            <span>ASYNC / AWAIT</span>
         </div>
     </section>
 
@@ -92,7 +91,6 @@
                 <h3>Учусь через практику</h3>
                 <p>Каждую неделю добавляю новую возможность: от простых переменных до форм, фильтров и анимаций.</p>
                 <p class="about-next">Количество навыков: <strong id="skills-count">0</strong></p>
-                <span class="about-link-placeholder">Подробнее обо мне ↗️ <small>появится на лекции №6</small></span>
                 <p class="contact-box" id="developer-city"></p>
                 <p class="contact-box" id="developer-email"></p>
                 <p class="availability" id="developer-availability"></p>
@@ -101,9 +99,9 @@
             </div>
             <aside class="learning-panel">
                 <p class="learning-caption">ПРОГРЕСС КУРСА</p>
-                <div class="progress-label"><strong>Growing Landing</strong><span>Старт</span></div>
+                <div class="progress-label"><strong>Growing Landing</strong><span>ЛР №14</span></div>
                 <div class="progress-track"><span></span></div>
-                <p>Сейчас сайт готов на HTML и CSS. JavaScript будем добавлять поэтапно.</p>
+                <p>Добавлены хранилища браузера, избранное, debounce для поиска, автоподсветка и асинхронная отправка формы.</p>
             </aside>
         </div>
     </section>
@@ -115,7 +113,7 @@
                     <p class="section-label">02 / Чем занимаюсь</p>
                     <h2>Что я могу <em>создать.</em></h2>
                 </div>
-                <p class="section-intro">Карточки генерируются динамически с помощью JavaScript.</p>
+                <p class="section-intro">Нажмите «Заказать», чтобы выбрать услугу и перейти к форме.</p>
             </div>
             <div class="cards" id="services-list"></div>
         </div>
@@ -127,7 +125,7 @@
                 <p class="section-label">03 / Портфолио</p>
                 <h2>Избранные <em>проекты.</em></h2>
             </div>
-            <p class="section-intro">Поиск по названию, описанию и технологиям вместе с фильтрами и сортировкой.</p>
+            <p class="section-intro">Поиск с debounce, избранное и фильтры сохраняются в браузере.</p>
         </div>
 
         <div class="portfolio-controls" aria-label="Поиск, фильтры и сортировка проектов">
@@ -136,6 +134,9 @@
                 <button type="button" class="filter-button" data-category="landing">Лендинги</button>
                 <button type="button" class="filter-button" data-category="shop">Магазины</button>
                 <button type="button" class="filter-button" data-category="app">Приложения</button>
+                <button type="button" class="filter-button" id="favorites-filter-btn" data-category="favorites">
+                    Избранное (<span id="favorites-count">0</span>)
+                </button>
             </div>
 
             <div class="portfolio-selects">
@@ -168,6 +169,7 @@
                     <div class="search-input-row">
                         <input id="project-search" type="search" placeholder="Название, описание или технология">
                         <button type="button" class="clear-search-btn" id="clear-search-btn" aria-label="Очистить поиск">Очистить</button>
+                        <button type="button" class="clear-search-btn" id="reset-all-btn">Сбросить всё</button>
                     </div>
                 </label>
             </div>
@@ -209,7 +211,7 @@
             <div>
                 <p class="section-label">05 / Контакты</p>
                 <h2>Есть идея?<br><em>Давайте обсудим.</em></h2>
-                <p>Заполните форму обратной связи — мы проверим все поля и локально обработаем заявку без отправки на сервер.</p>
+                <p>Заполните форму обратной связи — проверим поля, сохраним черновик в сессии и отправим заявку асинхронно.</p>
                 <a href="mailto:hello@example.com" class="contact-email">hello@example.com ↗️</a>
             </div>
 
@@ -261,7 +263,7 @@
                     <small class="field-error" id="agreement-error" aria-live="polite"></small>
                 </div>
 
-                <button class="button button-primary" type="submit">Отправить сообщение ↗️</button>
+                <button class="button button-primary" id="submit-btn" type="submit">Отправить сообщение ↗️</button>
                 <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
             </form>
         </div>
@@ -271,7 +273,7 @@
 <footer class="footer">
     <div class="container footer-inner">
         <a class="brand" href="#top"><span class="brand-mark">G</span> grow<span class="brand-dot">.</span>dev</a>
-        <span>Учебный проект · Growing Landing</span>
+        <span>Учебный проект · Growing Landing · ЛР №14</span>
         <a href="#top">Наверх ↑</a>
     </div>
 </footer>

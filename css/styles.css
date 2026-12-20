@@ -509,7 +509,7 @@ button {
 .progress-track span {
     display: block;
     height: 100%;
-    width: 35%;
+    width: 65%;
     border-radius: 1rem;
     background: var(--accent);
 }
@@ -588,7 +588,6 @@ button {
     font-size: 1.3rem;
 }
 
-/* Поиск, фильтры и сортировка */
 .portfolio-controls {
     display: flex;
     flex-direction: column;
@@ -691,6 +690,12 @@ button {
     background: #fff;
     display: flex;
     flex-direction: column;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.project-card.is-highlighted {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px #ece6ff;
 }
 
 .project-art {
@@ -729,6 +734,12 @@ button {
     font-size: 1.2rem;
 }
 
+.project-actions-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+}
+
 .project-badge {
     font-size: .75rem;
     font-weight: 800;
@@ -737,6 +748,22 @@ button {
     padding: .25rem .65rem;
     border-radius: 2rem;
     white-space: nowrap;
+}
+
+.fav-btn {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    border-radius: 2rem;
+    padding: .25rem .65rem;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.fav-btn.is-active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
 }
 
 .project-meta p {
@@ -821,7 +848,6 @@ button {
     color: var(--muted);
 }
 
-/* Форма обратной связи и валидация */
 .contact-section {
     padding-block: 6rem;
     background: #25243b;
