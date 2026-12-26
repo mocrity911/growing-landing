@@ -1,0 +1,168 @@
+[
+  {
+    "id": 1,
+    "title": "Growing Landing",
+    "description": "Адаптивный лендинг портфолио с динамическим интерфейсом на JavaScript.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "images/project-1.svg"
+  },
+  {
+    "id": 2,
+    "title": "Nordic Studio",
+    "description": "Минималистичный промо-сайт архитектурной студии с сеткой работ.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 4,
+    "year": 2024,
+    "image": "images/project-2.svg"
+  },
+  {
+    "id": 3,
+    "title": "Nomad Travel",
+    "description": "Лендинг горных туров по Кыргызстану с маршрутами и расписанием.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2025,
+    "image": "images/project-3.svg"
+  },
+  {
+    "id": 4,
+    "title": "Coffee Craft",
+    "description": "Одностраничный сайт спешелти-кофейни с меню и картой проезда.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 4,
+    "year": 2023,
+    "image": "images/project-4.svg"
+  },
+  {
+    "id": 5,
+    "title": "Smart Shop",
+    "description": "Интернет-магазин электроники с фильтрацией каталога и корзиной.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "images/project-5.svg"
+  },
+  {
+    "id": 6,
+    "title": "Green Market",
+    "description": "Онлайн-витрина фермерских продуктов с расчётом стоимости доставки.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "images/project-6.svg"
+  },
+  {
+    "id": 7,
+    "title": "BookStore KG",
+    "description": "Книжный интернет-магазин с подборками новинок и избранным.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2025,
+    "image": "images/project-7.svg"
+  },
+  {
+    "id": 8,
+    "title": "Minimal Wear",
+    "description": "Каталог базовой одежды с выбором размеров и просмотром карточек.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 3,
+    "year": 2024,
+    "image": "images/project-8.svg"
+  },
+  {
+    "id": 9,
+    "title": "Pulse Task Manager",
+    "description": "Веб-приложение для планирования учебных задач и дедлайнов.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "images/project-9.svg"
+  },
+  {
+    "id": 10,
+    "title": "Weather Forecast App",
+    "description": "Приложение прогноза погоды по городам с сохранением избранного.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "images/project-10.svg"
+  },
+  {
+    "id": 11,
+    "title": "Finance Tracker",
+    "description": "Трекер личных доходов и расходов с подсчётом баланса по категориям.",
+    "category": "app",
+    "technologies": [
+      "JavaScript",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "images/project-11.svg"
+  },
+  {
+    "id": 12,
+    "title": "Quiz Trainer",
+    "description": "Интерактивный тренажёр тестов по веб-разработке с подсчётом баллов.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2024,
+    "image": "images/project-12.svg"
+  }
+]
