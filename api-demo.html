@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЛР №15 — HTTP-методы JSONPlaceholder (Задание 08)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 32px auto; padding: 0 16px; line-height: 1.5; }
+    h1 { font-size: 24px; }
+    button { padding: 8px 14px; border-radius: 8px; border: 1px solid #94a3b8; background: #f8fafc; cursor: pointer; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 10px; min-height: 120px; overflow-x: auto; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>GET, POST, PUT, PATCH, DELETE</h1>
+  <p>
+    Запросы отправляются на JSONPlaceholder только по кнопке. Результаты видны здесь и в Console,
+    статусы — в DevTools → Network → Fetch/XHR. Изменения на сервере только имитируются.
+  </p>
+  <p><button type="button" id="run">Запустить демонстрацию</button></p>
+  <pre id="out" aria-live="polite"></pre>
+
+  <script type="module">
+    import { demo } from "./js/api-demo.js";
+
+    const out = document.getElementById("out");
+    const run = document.getElementById("run");
+
+    function log(title, data) {
+      out.textContent += title + "\n" + JSON.stringify(data, null, 2) + "\n\n";
+      console.log(title, data);
+    }
+
+    run.addEventListener("click", async () => {
+      run.disabled = true;
+      out.textContent = "";
+
+      try {
+        await demo(log);
+      } catch (err) {
+        out.textContent += "Ошибка: " + err.message + "\n";
+        console.error(err);
+      } finally {
+        run.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
